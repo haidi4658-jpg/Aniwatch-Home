@@ -1,0 +1,133 @@
+nav {
+  display: flex;
+  justify-content: space-between; /* pushes left & right apart */
+  align-items: center;
+  background: rgba(0, 0, 0, 0.329);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  padding: 10px 20px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-left ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-right input {
+  padding: 5px 10px;
+  gap: 60px;
+}
+a{
+    color: white;
+    text-decoration: none !important; 
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: rgb(23, 23, 92); /* your hover color */
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+button{
+  padding: 5px;
+  border-style: none;
+}
+button:hover{
+  background-color: rgb(23, 23, 92);
+  color: white;
+}
+body{
+    /* background-image: url(assests/aniwatch.to-alternatives.webp);
+    background-size: cover; */
+  background-image: url("assests/aniwatch.to-alternatives.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.slidersize {
+  width: 70%;        /* adjust size */
+  margin: 20px auto; /* centers horizontally */
+}
+#linkcolor{
+  color: white;
+}
+#top{
+  display: flex;
+  justify-content: center;
+  color: rgb(255, 255, 255);
+}
+.footer {
+  background: linear-gradient(to right, #0a2a66, #0f5bd3);
+  color: white;
+  padding: 40px 0 10px;
+  margin-top: 40px;
+}
+
+.footer-container {
+  width: 80%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer h3, .footer h5 {
+  margin-bottom: 15px;
+}
+
+.footer p {
+  font-size: 14px;
+  color: #ddd;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: #00eaff;
+}
+
+.footer-social a {
+  display: inline-block;
+  margin-bottom: 5px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 10px;
+  font-size: 14px;
+}
+.animetitle{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
